@@ -28,7 +28,7 @@ The table below shows the stages of risk management;
   
 ![Fig1](https://user-images.githubusercontent.com/68256356/98361822-481ebd00-203d-11eb-9d37-49429911bfd4.png)
 
-_**Figure 1:**The risk management process_
+_**Figure 1:** The risk management process_
 
 In risk management, first of all, risks should be clearly defined. Definitions should always be about the risk of something in a given time period.Historical data can be used. These data may not be considered as accurate predictions for estimation. The world we live in is constantly changing.[8] And the definitions of risk are changing. Therefore, risk definitions should be appropriate to the conditions
 The next step is risk analysis. At this stage, the probability and consequences of many situations that could go wrong are predicted. Next stage risk assessment, appropriate actions are determined to minimize probability. In the last section, plans are prepared for risk reduction and responsibility is given to the teams.[9] Health and Safety Executive (HSE) tell us that 'hazards' are those things which have the ability to cause harm, while 'risk' is the likelihood that harm will occur.[10] The damage here can be defined as follows; The purpose of the business is to gain money or value, anything that interrupts or slows down this process can be defined as harm.
