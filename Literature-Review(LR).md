@@ -75,7 +75,7 @@ Virtual Reality is a comprehensive integration technology that includes computer
 
 ![Figure4:Example of using the light vehicle simulator in full immersion VR.](![4](https://user-images.githubusercontent.com/68256356/98361963-84521d80-203d-11eb-8ce3-9bf8eb6248d5.png))
 
-![Figure5:An example of using only a computer in a desktop VR system](![5](https://user-images.githubusercontent.com/68256356/98361992-8fa54900-203d-11eb-9c55-315e369679be.png))
+![Figure5:An example of using only a computer in a desktop VR syste](https://user-images.githubusercontent.com/68256356/98361992-8fa54900-203d-11eb-9c55-315e369679be.png)
 
 ### 3.3. VR usage in education and training
 
