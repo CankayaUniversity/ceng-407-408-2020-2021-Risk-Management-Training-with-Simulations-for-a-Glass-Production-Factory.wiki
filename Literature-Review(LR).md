@@ -7,8 +7,7 @@ Ayşe Simge Almaş
 
 _Department of Computer Engineering, Çankaya University_
 
-![asd](https://user-images.githubusercontent.com/68256356/98365347-55d74100-2043-11eb-9b35-00ecb1d3dba3.png)
-
+![jhg](https://user-images.githubusercontent.com/68256356/98365618-b8c8d800-2043-11eb-9310-f55cee71e9b7.jpg)
 
 **Abstract:** Risk management is vital for businesses. Risk management is not only the responsibility of the managers. Every employee working in the workplace has a responsibility. All employees must receive risk management training. Traditional methods have been used in training until today. These methods are made using visual and auditory methods. The methods have a high success rate. But we can improve this success rate with the technologies we have. Using virtual reality, it can create an environment close to the environment at the time of risk. We can increase users' experience about what to do at risk.This aim is to develop an educational software that includes 3D virtual. By creating real working environments for users to show possible accidents or risks. In this case, to have information about what they should do when they encounter it.
 
