@@ -7,7 +7,6 @@ Ayşe Simge Almaş
 
 _Department of Computer Engineering, Çankaya University_
 
-![jhg](https://user-images.githubusercontent.com/68256356/98365618-b8c8d800-2043-11eb-9310-f55cee71e9b7.jpg)
 
 **Abstract:** Risk management is vital for businesses. Risk management is not only the responsibility of the managers. Every employee working in the workplace has a responsibility. All employees must receive risk management training. Traditional methods have been used in training until today. These methods are made using visual and auditory methods. The methods have a high success rate. But we can improve this success rate with the technologies we have. Using virtual reality, it can create an environment close to the environment at the time of risk. We can increase users' experience about what to do at risk.This aim is to develop an educational software that includes 3D virtual. By creating real working environments for users to show possible accidents or risks. In this case, to have information about what they should do when they encounter it.
 
@@ -27,7 +26,7 @@ In this study, we will explain how virtual reality technology is used in trainin
 Every business decision involves a number of risks.The elimination or control of risks and their effects must be managed.Risk management comes with a planned action to reduce risks.Risk management is a more complex structure than evaluating a specific situation. It is not as simple as the risk / reward ratio. The skills required for effective risk management awareness and effective communication.[7]]  Risk management is the responsibility of everyone in the business. Everyone the enterprise is necessary to promote, organize and manage. People should be aware of the risks and steps that can be taken.
 The table below shows the stages of risk management;
   
-![Figure 1:The risk management process](![1](https://user-images.githubusercontent.com/68256356/98361822-481ebd00-203d-11eb-9d37-49429911bfd4.png))
+![Figure 1:The risk management process](https://user-images.githubusercontent.com/68256356/98361822-481ebd00-203d-11eb-9d37-49429911bfd4.png)
 
 In risk management, first of all, risks should be clearly defined. Definitions should always be about the risk of something in a given time period.Historical data can be used. These data may not be considered as accurate predictions for estimation. The world we live in is constantly changing.[8] And the definitions of risk are changing. Therefore, risk definitions should be appropriate to the conditions
 The next step is risk analysis. At this stage, the probability and consequences of many situations that could go wrong are predicted. Next stage risk assessment, appropriate actions are determined to minimize probability. In the last section, plans are prepared for risk reduction and responsibility is given to the teams.[9] Health and Safety Executive (HSE) tell us that 'hazards' are those things which have the ability to cause harm, while 'risk' is the likelihood that harm will occur.[10] The damage here can be defined as follows; The purpose of the business is to gain money or value, anything that interrupts or slows down this process can be defined as harm.
@@ -50,7 +49,7 @@ Each item represents a class of decisions made affecting system productivity and
  
 
 
-![Figure 2:Summary OF Strategic Dimensions for Risk Management](![2](https://user-images.githubusercontent.com/68256356/98361863-5a006000-203d-11eb-8bf6-b2b62147abcb.png))
+![Figure 2:Summary OF Strategic Dimensions for Risk Management](https://user-images.githubusercontent.com/68256356/98361863-5a006000-203d-11eb-8bf6-b2b62147abcb.png)
 
 The strategic dimensions of the above items are listed in the table. A decision list is created with this table. And it provides a list of variables that can be used for decision making. Efficiency and security are critical goals in terms of risk management.[13] Long-term decision makers can endanger the system for short-term efficiency quantitative link between risk management and operations features allow evaluation of alternative strategies, and it provides decision support tailored to the specific system.
 
@@ -66,13 +65,13 @@ Virtual reality(VR) is an artificial environment experienced through images and 
 
 The term VR came from Jaron Lanier, founder of VPL Research. However, it was 1965 when Ivan Sutherland published an article titled "The Ultimate Display" that one day described what it was like.[20]Sensorama is a patented machine in 1962. Its system consisted of multiple sensors that could make a previously recorded film to be amplified by clear sound, odor, wind, and associated vibration. Sensorama was the first way to explore the VR system. It had most of the features of this type of medium, but there was no interaction.[21]
 
-![Figure3:Sensorama simulator device](![3](https://user-images.githubusercontent.com/68256356/98361892-65ec2200-203d-11eb-9dd7-77dbc547bdd0.png))
+![Figure3:Sensorama simulator device](https://user-images.githubusercontent.com/68256356/98361892-65ec2200-203d-11eb-9dd7-77dbc547bdd0.png)
 
 ### 3.2. VR Technology
 
 Virtual Reality is a comprehensive integration technology that includes computer graphics, human computer interaction technology, sensor technology, artificial intelligence and other fields. It integrates the latest development achievements. It is a high-tech simulation system powered by computer technology. It makes users participate through the appropriate device to experience and interact with the virtual world naturally.[22]There are different types of VR, the designed world includes mouse, keyboard, touchpad etc. The user is surrounded by a fully designed world and usually requires a head-mounted display.[19]Another way to distinguish between VR types is whether they are online or offline; According to Lee and Wong (2008)[23], the advantage of offline is that it can present better modeled objects.For the last five years, medicine, science, engineering, mechanics, architecture, etc. significant breakthroughs have been made in integrating VR technologies into learning environments, such as areas based on experience and visualization.[24]The power of virtual reality comes from providing opportunities to represent it with a high level of visual realism. The highly realistic depiction of the environment has a direct relationship with the user's sense of being in the event. As a result, immersive VR has the potential to encompass users' perceptions in a wide variety of different scenarios.[25]
 
-![Figure4:Example of using the light vehicle simulator in full immersion VR.](![4](https://user-images.githubusercontent.com/68256356/98361963-84521d80-203d-11eb-8ce3-9bf8eb6248d5.png))
+![Figure4:Example of using the light vehicle simulator in full immersion VR.](https://user-images.githubusercontent.com/68256356/98361963-84521d80-203d-11eb-8ce3-9bf8eb6248d5.png)
 
 ![Figure5:An example of using only a computer in a desktop VR syste](https://user-images.githubusercontent.com/68256356/98361992-8fa54900-203d-11eb-9c55-315e369679be.png)
 
@@ -174,14 +173,12 @@ CA, Jan. 1996.
 
 
 
-Figure1:Alexander, K. (1992) ‘Facilities risk management’, Facilities, Vol. 10, No. 4,
-April,p.89
-Figure2:Baron,Pat´e-Cornell(1999),’Designing Risk-Management Strategies
-for Critical Engineering Systems’,VOL. 46, NO. 1, FEBRUARY 
-Figure 3:J. W. V. De Faria, E. G. Figueiredo, and M. J. Teixeira, “History of VR and its use in medicine,” Revista de Medicina, vol. 93, no. 3, pp. 106– 114, 2015.
-Figure4 & Figure 5: Asmaa Saeed Alqahtani,Dr. Lamya Foaud Daghestani,Prof. Lamiaa Fattouh Ibrahim Department of Computer Science King Abdulaziz University Jeddah, Saudi Arabia.Environments and System Types of Virtual Reality Technology in STEM: A Survey.(IJACSA) International Journal of Advanced Computer Science and Applications,Vol. 8, No. 6, 2017
-	
-
+* Figure1:Alexander, K. (1992) ‘Facilities risk management’, Facilities, Vol. 10, No. 4,
+* April,p.89
+* Figure2:Baron,Pat´e-Cornell(1999),’Designing Risk-Management Strategies
+* for Critical Engineering Systems’,VOL. 46, NO. 1, FEBRUARY 
+* Figure 3:J. W. V. De Faria, E. G. Figueiredo, and M. J. Teixeira, “History of VR and its use in medicine,” Revista de Medicina, vol. 93, no. 3, pp. 106– 114, 2015.
+* Figure4 & Figure 5: Asmaa Saeed Alqahtani,Dr. Lamya Foaud Daghestani,Prof. Lamiaa Fattouh Ibrahim Department of Computer Science King Abdulaziz University Jeddah, Saudi Arabia.Environments and System Types of Virtual Reality Technology in STEM: A Survey.(IJACSA) International Journal of Advanced Computer Science and Applications,Vol. 8, No. 6, 2017
 
 
 
