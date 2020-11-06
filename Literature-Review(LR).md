@@ -24,7 +24,7 @@ Virtual reality (VR) is a rapidly evolving computer interface that immerses the 
 [6]]As possible situations and scenarios at workplaces become more complex, virtual reality has proven to be advantageous for emerging needs in risk management education. There is a need for virtual environments that will put employees in various situations, test and encourage knowledge and competencies that can be applied in real working conditions.
 In this study, we will explain how virtual reality technology is used in training in many sectors, how organizations carry out risk management training, and how virtual reality training can be provided in risk management training.
 
-
+![Figure1](https://user-images.githubusercontent.com/68256356/98350271-2b2dbe00-202c-11eb-8e17-ee65d3bfb6d9.png)
 
 Risk Management
 
