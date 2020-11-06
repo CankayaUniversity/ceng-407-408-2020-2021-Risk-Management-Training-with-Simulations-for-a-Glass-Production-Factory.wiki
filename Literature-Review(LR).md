@@ -28,7 +28,7 @@ In this study, we will explain how virtual reality technology is used in trainin
 Every business decision involves a number of risks.The elimination or control of risks and their effects must be managed.Risk management comes with a planned action to reduce risks.Risk management is a more complex structure than evaluating a specific situation. It is not as simple as the risk / reward ratio. The skills required for effective risk management awareness and effective communication.[7]]  Risk management is the responsibility of everyone in the business. Everyone the enterprise is necessary to promote, organize and manage. People should be aware of the risks and steps that can be taken.
 The table below shows the stages of risk management;
   
-Figure 1:The risk management process
+
 
 In risk management, first of all, risks should be clearly defined. Definitions should always be about the risk of something in a given time period.Historical data can be used. These data may not be considered as accurate predictions for estimation. The world we live in is constantly changing.[8] And the definitions of risk are changing. Therefore, risk definitions should be appropriate to the conditions
 The next step is risk analysis. At this stage, the probability and consequences of many situations that could go wrong are predicted. Next stage risk assessment, appropriate actions are determined to minimize probability. In the last section, plans are prepared for risk reduction and responsibility is given to the teams.[9] Health and Safety Executive (HSE) tell us that 'hazards' are those things which have the ability to cause harm, while 'risk' is the likelihood that harm will occur.[10] The damage here can be defined as follows; The purpose of the business is to gain money or value, anything that interrupts or slows down this process can be defined as harm.
@@ -49,7 +49,7 @@ The central elements that constitute an RMS include:
 • system decommissioning.
 Each item represents a class of decisions made affecting system productivity and security. Opposite these different dimensions, balancing the organization, production maximization with operation and cost minimization creates a safe and reliable system. Strategic in general dimensions are not independent. Management decisions regarding each strategic dimension affect the state and availability of technical information components or the decisions and actions of individuals working the system on a daily basis.
  
-	Figure 2:Summary OF Strategic Dimensions for Risk Management
+
 
 The strategic dimensions of the above items are listed in the table. A decision list is created with this table. And it provides a list of variables that can be used for decision making. Efficiency and security are critical goals in terms of risk management.[13] Long-term decision makers can endanger the system for short-term efficiency quantitative link between risk management and operations features allow evaluation of alternative strategies, and it provides decision support tailored to the specific system.
 
@@ -61,31 +61,25 @@ Teams of organizations should receive risk management training. Risk management 
 ## 3.	Virtual Reality
 Virtual reality(VR) is an artificial environment experienced through images and sound created using computer software. Virtual reality allows the user to enter and explore a world designed similar to the real world.[19]
 
-	### 3.1. History of VR
+### 3.1. History of VR
 
 The term VR came from Jaron Lanier, founder of VPL Research. However, it was 1965 when Ivan Sutherland published an article titled "The Ultimate Display" that one day described what it was like.[20]Sensorama is a patented machine in 1962. Its system consisted of multiple sensors that could make a previously recorded film to be amplified by clear sound, odor, wind, and associated vibration. Sensorama was the first way to explore the VR system. It had most of the features of this type of medium, but there was no interaction.[21]
 
- 
-Figure3:Sensorama simulator device
 
 ### 3.2. VR Technology
+
 Virtual Reality is a comprehensive integration technology that includes computer graphics, human computer interaction technology, sensor technology, artificial intelligence and other fields. It integrates the latest development achievements. It is a high-tech simulation system powered by computer technology. It makes users participate through the appropriate device to experience and interact with the virtual world naturally.[22]There are different types of VR, the designed world includes mouse, keyboard, touchpad etc. The user is surrounded by a fully designed world and usually requires a head-mounted display.[19]Another way to distinguish between VR types is whether they are online or offline; According to Lee and Wong (2008)[23], the advantage of offline is that it can present better modeled objects.For the last five years, medicine, science, engineering, mechanics, architecture, etc. significant breakthroughs have been made in integrating VR technologies into learning environments, such as areas based on experience and visualization.[24]The power of virtual reality comes from providing opportunities to represent it with a high level of visual realism. The highly realistic depiction of the environment has a direct relationship with the user's sense of being in the event. As a result, immersive VR has the potential to encompass users' perceptions in a wide variety of different scenarios.[25]
-
- 
-Figure4:Example of using the light vehicle simulator in full immersion VR.
-
-
- 
-Figure5:An example of using only a computer in a desktop VR system.
 
 
 ### 3.3. VR usage in education and training
+
 	Virtual reality has existed in the realm of education for over half a century. Even though there is an important amount of research investigating virtual reality applications for education and training, this technology has had limited use until recently [26]. The biggest reason for this problem is the high cost of this technology. A virtual reality hardware’s cost has decreased 45,000USD to 1,300USD between 2006 and 2014[27]. The investments of giant high-tech companies cannot be denied in this development. Facebook bought Oculus for $2 billion and Sony, Samsung, HTC and Google are making huge investments in VR[28].  Thanks to these improvements VR sets become more accessible for end-users. The advent of cheap virtual reality display technology has made new possibilities for developing education and training in immersive and engaging ways widely available. In the past, technical challenges and prohibitive cost have impeded the progress of virtual reality in education. With the advancement in technology in the past few years, new forms of teaching have emerged and one of the forms is Virtual Reality.[29]
 
 There are a lot of research that measures the VR headsets efficiency instead of old techniques. One of the experiments has been realised by Stelian et. al.[30]. Research mentions that using the VR application among students causes an increase in the efficiency of learning tested concepts. In their research, learning of the bubble sort algorithm tested among a group of 30 first and third year Automation and Computer engineering students. A sort problem has been given to students after using a VR application. Only 17% of them have solved the given problem under 40 second and as expected these are already experienced using VR applications and VR headset. Generally experience showed that the results were considerably better for the user who had never used a VR application and VR headset. Instead of these researches, there are other researches that search for a new effective way to use VR in education. An example research has been done by Christian Moro et. al.[31]. In the research, different VR technologies like desktop-based and mobile-based have compared their effectiveness and cost in anatomy lectures for students studying health sciences and medicine. Of course, desktop-based VR has more performance quality and is more professional for big experiments. However, in basic lecture presentations, experiments showed that mobile-based VR applications are as effective as desktop-based VR besides being cheaper for students. In another study conducted to look at the effects of this technology from an emotional perspective, Priestman [32] mentioned the simulation Outcasted. This VR experience is a true story of how people become homeless. Players feel the social rejection that many homeless people face and after simulation players build empathy with them. Developing such feelings like empathy in children is particularly important in this age of difficulty understanding others' perspectives.[33]
 
 
 ### 3.4. VR in industry
+
 Billions of machines, systems and sensors around the world communicate and share information with each other. Industry 4.0 compiles past industrial revolutions with the latest technologies today. The industrial revolution that is taking place aims to increase manufacturing efficiency by safely analyzing data and generating information that can positively affect companies.
 
 Today, thousands of factory workers are training with VR devices. Because VR applications offer employees unlimited space by accurately simulating factory operations. With this application, logistics, IT systems, repairs, assembly processes are taught step by step to the level that workers can use completely independently of a second person. In addition, minimum costs and errors in learning development can be measured. Especially when a factory is being built, training can begin before the physical establishment of the factory. Companies are developing training concepts in VR applications that can be customized for different types of factories and adapted to different types globally.
@@ -94,6 +88,7 @@ While most applications in virtual reality technology have been developed for th
 
 
 ## 4.	Unity as a Game Engine
+
 	Unity is a software that allows programmers to create games and simulations. Unity has support to build an application for Android, Apple, Windows and other popular platforms. Moreover, VR and AR applications are supported on Unity defaultly.  Users can develop 2D and 3D applications and Unity is a very supportive interface to make simulations in three dimensions and so applications get more real taste easily. Also, Unitys' physic effects get help to that realism. Besides, Unity supports C# programming language and moreover, Unity has private usable functions developed as libraries in C# language. In addition to the programming language, the GameObject and component system enables us to define complex hierarchical tasks [35].  A last advantage of Unity is having a large developer community and that provides a lot of sources on the web.
 
 ## 5.	Conclusion
