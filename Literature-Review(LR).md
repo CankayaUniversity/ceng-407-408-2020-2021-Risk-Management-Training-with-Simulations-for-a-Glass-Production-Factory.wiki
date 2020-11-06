@@ -49,7 +49,7 @@ The central elements that constitute an RMS include:
 • system decommissioning.
 Each item represents a class of decisions made affecting system productivity and security. Opposite these different dimensions, balancing the organization, production maximization with operation and cost minimization creates a safe and reliable system. Strategic in general dimensions are not independent. Management decisions regarding each strategic dimension affect the state and availability of technical information components or the decisions and actions of individuals working the system on a daily basis.
  
-![Figure1](![5](https://user-images.githubusercontent.com/68256356/98363098-77362e00-203f-11eb-9200-41faa388b7b4.png))
+![Figure1]( ![5](https://user-images.githubusercontent.com/68256356/98363378-f166b280-203f-11eb-8cb1-1c3c8b05bec1.png))
 
 The strategic dimensions of the above items are listed in the table. A decision list is created with this table. And it provides a list of variables that can be used for decision making. Efficiency and security are critical goals in terms of risk management.[13] Long-term decision makers can endanger the system for short-term efficiency quantitative link between risk management and operations features allow evaluation of alternative strategies, and it provides decision support tailored to the specific system.
 
