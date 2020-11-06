@@ -127,49 +127,49 @@ In this literature review, Risk management and VR topics has scanned with their 
 
 
 REFERENCES:
-[1]Mujber, T. S., Szecsi, T., & Hashmi, M. S. (2004). Virtual reality applications in manufacturing process simulation. Journal of materials processing technology, 155, 1834-1838.
-[2]Zhao, D., & Lucas, J. (2015). Virtual reality simulation for construction safety promotion. International journal of injury control and safety promotion, 22(1), 57-67.
-[3]Chan, S., Conti, F., Salisbury, K., & Blevins, N. H. (2013). Virtual reality simulation in neurosurgery: technologies and evolution. Neurosurgery, 72(suppl_1), A154-A164.
-[4]Gorrindo, T., & Groves, J. E. (2009). Computer simulation and virtual reality in the diagnosis and treatment of psychiatric disorders.
-[5]Tvenge, N., Ogorodnyk, O., Østbø, N. P., & Martinsen, K. (2020). Added value of a virtual approach to simulation-based learning in a manufacturing learning factory. Procedia CIRP, 88, 36-41.
-[6]Barot, C., Lourdeaux, D., Burkhardt, J. M., Amokrane, K., & Lenne, D. (2013). V3S: A virtual environment for risk-management training based on human-activity models. Presence, 22(1), 1-19.
-[7]Alexander, ‘Facilities risk management’, Facilities, Vol. 10, No. 4,April 1992
-[8]Thomas, (1990) Risk, Strategy and Management, JAI Press,Greenwich, CT.
-[9]Booty,F.(2006),’Facilities Management’,p.230
-[10]Woodruff,(2005),’Consequence and likelihood in risk estimation: A matter of    balance in UK health and safety risk assessment practice ‘,August
-[11]Baron,Pat´e-Cornell(1999),’Designing Risk-Management Strategies
-for Critical Engineering Systems’,VOL. 46, NO. 1, FEBRUARY 
-[12]M. E. Pat´e-Cornell, “Organizational aspects of engineering system
-safety: The case of offshore platforms,” Science, vol. 250, pp.
-1210–1217, Nov. 1990.
-[13] M. M. Baron, “Managing the tradeoff between productivity and safety:
-Risk management strategies for critical engineering systems,” Ph.D.
-dissertation, Ind. Eng. Eng. Manage. Dep., Stanford Univ., Stanford,
-CA, Jan. 1996.
-[14]TerjeAven.Risk assessment and risk management: Review of recent advances on their foundation.Volume 253, Issue 1, 16 August 2016.
-[15]Samer Alhawaria,Louay Karadshehb,Amine Nehari Taletc,Ebrahim Mansoura.Knowledge-Based Risk Management framework for Information Technology project.Volume 32, Issue 1, February 2012.
-[16]Hossein Adibi, Nader Khalesi, Hamid Ravaghi, Mahdi Jafari & Ali Reza Jeddian .Development of an effective risk management system in a teaching hospital.Journal of Diabetes & Metabolic Disorders volume 11, Article number: 15 (2012)
-[17]János Ivanyos,Éva Sándor-Kriszt.Risk Management Measurement and Evaluation Methods Based on Performance Indicators.Public Finance Quarterly,2016/2.
-[18]Anna Corinna Cagliano-Grimaldi, Sabrina-Rafele, Carlo .Choosing project risk management techniques. A theoretical framework.Published online: 27 Mar 2014.
+* [1]Mujber, T. S., Szecsi, T., & Hashmi, M. S. (2004). Virtual reality applications in manufacturing process simulation. Journal of materials processing technology, 155, 1834-1838.
+* [2]Zhao, D., & Lucas, J. (2015). Virtual reality simulation for construction safety promotion. International journal of injury control and safety promotion, 22(1), 57-67.
+* [3]Chan, S., Conti, F., Salisbury, K., & Blevins, N. H. (2013). Virtual reality simulation in neurosurgery: technologies and evolution. Neurosurgery, 72(suppl_1), A154-A164.
+* [4]Gorrindo, T., & Groves, J. E. (2009). Computer simulation and virtual reality in the diagnosis and treatment of psychiatric disorders.
+* [5]Tvenge, N., Ogorodnyk, O., Østbø, N. P., & Martinsen, K. (2020). Added value of a virtual approach to simulation-based learning in a manufacturing learning factory. Procedia CIRP, 88, 36-41.
+* [6]Barot, C., Lourdeaux, D., Burkhardt, J. M., Amokrane, K., & Lenne, D. (2013). V3S: A virtual environment for risk-management training based on human-activity models. Presence, 22(1), 1-19.
+* [7]Alexander, ‘Facilities risk management’, Facilities, Vol. 10, No. 4,April 1992
+* [8]Thomas, (1990) Risk, Strategy and Management, JAI Press,Greenwich, CT.
+* [9]Booty,F.(2006),’Facilities Management’,p.230
+* [10]Woodruff,(2005),’Consequence and likelihood in risk estimation: A matter of    balance in UK health and safety risk assessment practice ‘,August
+* [11]Baron,Pat´e-Cornell(1999),’Designing Risk-Management Strategies
+* for Critical Engineering Systems’,VOL. 46, NO. 1, FEBRUARY 
+* [12]M. E. Pat´e-Cornell, “Organizational aspects of engineering system
+* safety: The case of offshore platforms,” Science, vol. 250, pp.
+* 1210–1217, Nov. 1990.
+* [13] M. M. Baron, “Managing the tradeoff between productivity and safety:
+* Risk management strategies for critical engineering systems,” Ph.D.
+* dissertation, Ind. Eng. Eng. Manage. Dep., Stanford Univ., Stanford,
+* CA, Jan. 1996.
+* [14]TerjeAven.Risk assessment and risk management: Review of recent advances on their foundation.Volume 253, Issue 1, 16 August 2016.
+* [15]Samer Alhawaria,Louay Karadshehb,Amine Nehari Taletc,Ebrahim Mansoura.Knowledge-Based Risk Management framework for Information Technology project.Volume 32, Issue 1, February 2012.
+* [16]Hossein Adibi, Nader Khalesi, Hamid Ravaghi, Mahdi Jafari & Ali Reza Jeddian .Development of an effective risk management system in a teaching hospital.Journal of Diabetes & Metabolic Disorders volume 11, Article number: 15 (2012)
+* [17]János Ivanyos,Éva Sándor-Kriszt.Risk Management Measurement and Evaluation Methods Based on Performance Indicators.Public Finance Quarterly,2016/2.
+* [18]Anna Corinna Cagliano-Grimaldi, Sabrina-Rafele, Carlo .Choosing project risk management techniques. A theoretical framework.Published online: 27 Mar 2014.
 
 
-[19]Philip Calvert School of Information Management, Victoria University of Wellington, Wellington, New Zealand.Virtual reality as a tool for teaching library design.Education for Information 35 (2019) 439–450
-[20]S. Mandal, “Brief Introduction of VR & its Challenges,” 2013
-[21]T. Mazuryk and M. Gervautz, “VR-history, applications, technology and future,” 1996
-[22]Zhimin Gao and Jiaxi Huang* Huaihua University, Huaihua 418000, Hunan Province, China.DESIGN AND APPLICATION OF VIRTUAL REALITY TECHNOLOGY IN 3D INTERIOR DESIGN AND SIMULATION SYSTEM.ACADEMIC JOURNAL OF MANUFACTURING ENGINEERING, VOL. 16 , ISSUE 3 /2018 
-[23]Lee, E.A.L., & Wong, K.W. (2008). A review of using virtual reality for learning. In Transactions on edutainment I, pp. 231–241, Berlin: Springer.
-[24]Zeynep Tacgin (Marmara University, Turkey) and Barney Dalgarno (University of Canberra, Australia)Building an Instructional Design Model for Immersive Virtual Reality Learning Environments
-[25]Tacgin, Z. (2018). Proposing an Instructional Design Model With Designing and Developing Sensory Immersive VRLE to Teach Concepts And Procedures. In Academic Studies in Educational Science. Montenegro: IVPE. 
-[26]Kavanagh, S., Luxton-Reilly, A., Wuensche, B., & Plimmer, B. (2017). A systematic review of Virtual Reality in education. Themes in Science and Technology Education, 10(2), 85-119.
-[27]Hodgson E, Bachmann ER, Vincent D, Zmuda M, Waller D, Calusdian J. WeaVR: a self-contained and wearable immersive virtual environment simulation system. Behav Res Methods. 2015 Mar;47(1):296-307. doi: 10.3758/s13428-014-0463-1. PMID: 24737097.
-[28]Castelvecchi, D. (2016). Low-cost headsets boost virtual reality's lab appeal. Nature, 533(7602).
-[29]Hussein, M., & Nätterdal, C. (2015). The benefits of virtual reality in education-A comparision Study.
-[30]Nicola, S., Stoicu-Tivadar, L., & Patrascoiu, A. (2018, November). VR for education in information and tehnology: application for bubble sort. In 2018 International Symposium on Electronics and Telecommunications (ISETC) (pp. 1-4). IEEE.
-[31]Moro, C., Štromberga, Z., & Stirling, A. (2017). Virtualisation devices for student learning: Comparison between desktop-based (Oculus Rift) and mobile-based (Gear VR) virtual reality in medical and health science education. Australasian Journal of Educational Technology, 33(6).
-[32]Priestman, C. (2015) ‘The video game trying to change how we teach the homeless’, Kill Screen, 26 March, Retrieved from https.//killscreen.com/articles/outcasted/
-[33]Hu-Au, E., & Lee, J. J. (2017). Virtual reality in education: a tool for learning in the experience age. International Journal of Innovation in Education, 4(4), 215-226.
-[34]Berg, L. P., & Vance, J. M. (2017). Industry use of virtual reality in product design and manufacturing: a survey. Virtual reality, 21(1), 1-17.
-[35]Juliani, A., Berges, V. P., Vckay, E., Gao, Y., Henry, H., Mattar, M., & Lange, D. (2018). Unity: A general platform for intelligent agents. arXiv preprint arXiv:1809.02627.
+* [19]Philip Calvert School of Information Management, Victoria University of Wellington, Wellington, New Zealand.Virtual reality as a tool for teaching library design.Education for Information 35 (2019) 439–450
+* [20]S. Mandal, “Brief Introduction of VR & its Challenges,” 2013
+* [21]T. Mazuryk and M. Gervautz, “VR-history, applications, technology and future,” 1996
+* [22]Zhimin Gao and Jiaxi Huang* Huaihua University, Huaihua 418000, Hunan Province, China.DESIGN AND APPLICATION OF VIRTUAL REALITY TECHNOLOGY IN 3D INTERIOR DESIGN AND SIMULATION SYSTEM.ACADEMIC JOURNAL OF MANUFACTURING ENGINEERING, VOL. 16 , ISSUE 3 /2018 
+* [23]Lee, E.A.L., & Wong, K.W. (2008). A review of using virtual reality for learning. In Transactions on edutainment I, pp. 231–241, Berlin: Springer.
+* [24]Zeynep Tacgin (Marmara University, Turkey) and Barney Dalgarno (University of Canberra, Australia)Building an Instructional Design Model for Immersive Virtual Reality Learning Environments
+* [25]Tacgin, Z. (2018). Proposing an Instructional Design Model With Designing and Developing Sensory Immersive VRLE to Teach Concepts And Procedures. In Academic Studies in Educational Science. Montenegro: IVPE. 
+* [26]Kavanagh, S., Luxton-Reilly, A., Wuensche, B., & Plimmer, B. (2017). A systematic review of Virtual Reality in education. Themes in Science and Technology Education, 10(2), 85-119.
+* [27]Hodgson E, Bachmann ER, Vincent D, Zmuda M, Waller D, Calusdian J. WeaVR: a self-contained and wearable immersive virtual environment simulation system. Behav Res Methods. 2015 Mar;47(1):296-307. doi: 10.3758/s13428-014-0463-1. PMID: 24737097.
+* [28]Castelvecchi, D. (2016). Low-cost headsets boost virtual reality's lab appeal. Nature, 533(7602).
+* [29]Hussein, M., & Nätterdal, C. (2015). The benefits of virtual reality in education-A comparision Study.
+* [30]Nicola, S., Stoicu-Tivadar, L., & Patrascoiu, A. (2018, November). VR for education in information and tehnology: application for bubble sort. In 2018 International Symposium on Electronics and Telecommunications (ISETC) (pp. 1-4). IEEE.
+* [31]Moro, C., Štromberga, Z., & Stirling, A. (2017). Virtualisation devices for student learning: Comparison between desktop-based (Oculus Rift) and mobile-based (Gear VR) virtual reality in medical and health science education. Australasian Journal of Educational Technology, 33(6).
+* [32]Priestman, C. (2015) ‘The video game trying to change how we teach the homeless’, Kill Screen, 26 March, Retrieved from https.//killscreen.com/articles/outcasted/
+* [33]Hu-Au, E., & Lee, J. J. (2017). Virtual reality in education: a tool for learning in the experience age. International Journal of Innovation in Education, 4(4), 215-226.
+* [34]Berg, L. P., & Vance, J. M. (2017). Industry use of virtual reality in product design and manufacturing: a survey. Virtual reality, 21(1), 1-17.
+* [35]Juliani, A., Berges, V. P., Vckay, E., Gao, Y., Henry, H., Mattar, M., & Lange, D. (2018). Unity: A general platform for intelligent agents. arXiv preprint arXiv:1809.02627.
 
 
 
