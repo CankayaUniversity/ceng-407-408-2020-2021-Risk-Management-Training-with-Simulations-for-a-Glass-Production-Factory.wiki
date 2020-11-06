@@ -53,7 +53,7 @@ Each item represents a class of decisions made affecting system productivity and
 
 ![Fig 2](https://user-images.githubusercontent.com/68256356/98361863-5a006000-203d-11eb-8bf6-b2b62147abcb.png)
 
-_**Figure 2:**Summary OF Strategic Dimensions for Risk Management_
+_**Figure 2:** Summary OF Strategic Dimensions for Risk Management_
 
 The strategic dimensions of the above items are listed in the table. A decision list is created with this table. And it provides a list of variables that can be used for decision making. Efficiency and security are critical goals in terms of risk management.[13] Long-term decision makers can endanger the system for short-term efficiency quantitative link between risk management and operations features allow evaluation of alternative strategies, and it provides decision support tailored to the specific system.
 
@@ -71,7 +71,7 @@ The term VR came from Jaron Lanier, founder of VPL Research. However, it was 196
 
 ![Fig3](https://user-images.githubusercontent.com/68256356/98361892-65ec2200-203d-11eb-9dd7-77dbc547bdd0.png)
 
-_**Figure3:**Sensorama simulator device_
+_**Figure3:** Sensorama simulator device_
 
 ### 3.2. VR Technology
 
@@ -79,11 +79,11 @@ Virtual Reality is a comprehensive integration technology that includes computer
 
 ![Fig4](https://user-images.githubusercontent.com/68256356/98361963-84521d80-203d-11eb-8ce3-9bf8eb6248d5.png)
 
-_**Figure4:**Example of using the light vehicle simulator in full immersion VR._
+_**Figure4:** Example of using the light vehicle simulator in full immersion VR._
 
 ![Fig5](https://user-images.githubusercontent.com/68256356/98361992-8fa54900-203d-11eb-9c55-315e369679be.png)
 
-_**Figure5:**An example of using only a computer in a desktop VR system._
+_**Figure5:** An example of using only a computer in a desktop VR system._
 
 ### 3.3. VR usage in education and training
 
