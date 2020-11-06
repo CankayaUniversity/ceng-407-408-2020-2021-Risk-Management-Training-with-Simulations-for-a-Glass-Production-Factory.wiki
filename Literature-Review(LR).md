@@ -183,8 +183,7 @@ CA, Jan. 1996.
 
 
 
-* Figure1:Alexander, K. (1992) ‘Facilities risk management’, Facilities, Vol. 10, No. 4,
-* April,p.89
+* Figure1:Alexander, K. (1992) ‘Facilities risk management’, Facilities, Vol. 10, No. 4, April,p.89
 * Figure2:Baron,Pat´e-Cornell(1999),’Designing Risk-Management Strategies
 * for Critical Engineering Systems’,VOL. 46, NO. 1, FEBRUARY 
 * Figure 3:J. W. V. De Faria, E. G. Figueiredo, and M. J. Teixeira, “History of VR and its use in medicine,” Revista de Medicina, vol. 93, no. 3, pp. 106– 114, 2015.
