@@ -62,6 +62,7 @@ Teams of organizations should receive risk management training. Risk management 
 Virtual reality(VR) is an artificial environment experienced through images and sound created using computer software. Virtual reality allows the user to enter and explore a world designed similar to the real world.[19]
 
 	### 3.1. History of VR
+
 The term VR came from Jaron Lanier, founder of VPL Research. However, it was 1965 when Ivan Sutherland published an article titled "The Ultimate Display" that one day described what it was like.[20]Sensorama is a patented machine in 1962. Its system consisted of multiple sensors that could make a previously recorded film to be amplified by clear sound, odor, wind, and associated vibration. Sensorama was the first way to explore the VR system. It had most of the features of this type of medium, but there was no interaction.[21]
 
  
