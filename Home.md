@@ -8,4 +8,4 @@ Risk management is vital for businesses. Risk management is not only the respons
 * Ecem EMİROĞLU
 * Ayşe Simge ALMAŞ
 # **Advisor**
-* Gül TOKDEMİR
+* Dr. Gül TOKDEMİR
