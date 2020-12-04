@@ -1,8 +1,22 @@
 # Software Requirements Specification
 
-[1. Introduction](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Risk-Management-Training-with-Simulations-for-a-Glass-Production-Factory/wiki/Software-Requirements-Specification-(SRS)#1introduction)
-[1.2 Scope of Purpose](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Risk-Management-Training-with-Simulations-for-a-Glass-Production-Factory/wiki/Software-Requirements-Specification-(SRS)#12-scope-of-purpose)
-[1.3 Glossary](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Risk-Management-Training-with-Simulations-for-a-Glass-Production-Factory/wiki/Software-Requirements-Specification-(SRS)#13-glossary)
+1. [1. Introduction](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Risk-Management-Training-with-Simulations-for-a-Glass-Production-Factory/wiki/Software-Requirements-Specification-(SRS)#1introduction)
+* [1.1 Purpose](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Risk-Management-Training-with-Simulations-for-a-Glass-Production-Factory/wiki/Software-Requirements-Specification-(SRS)#11--purpose)
+* [1.2 Scope of Purpose](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Risk-Management-Training-with-Simulations-for-a-Glass-Production-Factory/wiki/Software-Requirements-Specification-(SRS)#12-scope-of-purpose)
+* [1.3 Glossary](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Risk-Management-Training-with-Simulations-for-a-Glass-Production-Factory/wiki/Software-Requirements-Specification-(SRS)#13-glossary)
+* [1.4 Overview](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Risk-Management-Training-with-Simulations-for-a-Glass-Production-Factory/wiki/Software-Requirements-Specification-(SRS)#14-overview)
+1. [2. Overall Description](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Risk-Management-Training-with-Simulations-for-a-Glass-Production-Factory/wiki/Software-Requirements-Specification-(SRS)#2overall-description)
+* [2.1 Product Perspective](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Risk-Management-Training-with-Simulations-for-a-Glass-Production-Factory/wiki/Software-Requirements-Specification-(SRS)#21-product-perspective)
+* [2.2 Development Methodology](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Risk-Management-Training-with-Simulations-for-a-Glass-Production-Factory/wiki/Software-Requirements-Specification-(SRS)#22-development-methodology)
+* [2.3 User Characteristic](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Risk-Management-Training-with-Simulations-for-a-Glass-Production-Factory/wiki/Software-Requirements-Specification-(SRS)#23-user-characteristic)
+1. [3. Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Risk-Management-Training-with-Simulations-for-a-Glass-Production-Factory/wiki/Software-Requirements-Specification-(SRS)#3-requirements-specification)
+* [3.1 External Interface Requirements](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Risk-Management-Training-with-Simulations-for-a-Glass-Production-Factory/wiki/Software-Requirements-Specification-(SRS)#31-external-interface-requirements)
+* [3.2 Functional Requirements](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Risk-Management-Training-with-Simulations-for-a-Glass-Production-Factory/wiki/Software-Requirements-Specification-(SRS)#32-functional-requirements)
+* [3.3 Performance Requirements](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Risk-Management-Training-with-Simulations-for-a-Glass-Production-Factory/wiki/Software-Requirements-Specification-(SRS)#33-performance-requirement)
+* [3.4 Software System Attributes](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Risk-Management-Training-with-Simulations-for-a-Glass-Production-Factory/wiki/Software-Requirements-Specification-(SRS)#34-software-system-attributes)
+* [3.5 Safety Requirements](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Risk-Management-Training-with-Simulations-for-a-Glass-Production-Factory/wiki/Software-Requirements-Specification-(SRS)#35-safety-requirement)
+1. [4. Referances](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Risk-Management-Training-with-Simulations-for-a-Glass-Production-Factory/wiki/Software-Requirements-Specification-(SRS)#4references)
+
 
 
 * Ecem Emiroğlu	201611018
@@ -203,7 +217,7 @@ In the scenario mode, the user proceeds by completing three different scenarios,
 1. When the user successfully completes the first scenario, the next scenario that must be completed begins.
 1. When the scenarios are over, the user completes the simulation.
 
-## 3.3 Performance Requirement
+## 3.3 Performance Requirements
 To keep real the simulation, the simulation must work without any lag. VR applications must more simple than PC applications because VR systems need more power to perform the task. The minimum system requirements[1] of Occulus Rift 2 are:
 * CPU: Intel i5-4590 / AMD Ryzen 5 1500X or greater
 * RAM: 8 GB
@@ -213,20 +227,20 @@ To keep real the simulation, the simulation must work without any lag. VR applic
 * VERTEX SHADER: 5.1
 * DEDICATED VIDEO RAM: 3 GB
 ## 3.4 Software System Attributes
-### 3.6.1 Portability
+### 3.4.1 Portability
 M-Risk is created by applying Unity 3D to integrate Oculus Quest 2 virtual reality glasses.Unity3D supports many virtual reality glasses, so the system can be used with VR glasses such as  Samsung Gear VR, HTC Vive, etc. by making adjustments in the system.
-### 3.6.2 Performance
+### 3.4.2 Performance
 With the training mode, the initial training we give to the user to understand the system should be completed in approximately seven minutes. As the user starts to see the objects in the designed environment, the details of the object are given. The object should not be rendered until the user sees it.
-### 3.6.3 Usability
+### 3.4.3 Usability
 It is foreseen to be used for employees to be taken in system risk management training, it has a simple interface that can be understood by everyone. There is a training mode so that the employees can detect the system before testing, with this mode they are accustomed to the virtual reality system.
-### 3.6.4 Availability
+### 3.4.4 Availability
 The system is open to the users determined by the admin, and the admin's permission is used.
-### 3.6.5 Scalability
+### 3.4.5 Scalability
 The system can be used with only one user, so there is no scalability requirement.
-### 3.6.6 Security
+### 3.4.6 Security
 The system is not used except for factory employees. Performance reports of employees and users who have used the program can only view the admin profile. The admin can make changes about the participants and their information.
 
-## 3.5 Safety Requirement
+## 3.5 Safety Requirements
 The program will be used in VR devices. For this reason, at least 2 square meters of space is required for the user to move. There should be no objects in this area. They can get caught in these obstacles and injured. They could damage the VR device. Prolonged use of the VR device can cause headaches, nausea, and some radio symptoms.
 
 # 4.References
