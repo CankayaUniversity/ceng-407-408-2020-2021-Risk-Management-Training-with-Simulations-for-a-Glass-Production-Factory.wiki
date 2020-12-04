@@ -104,13 +104,15 @@ _Figure 1: Home Screen Use Case Diagram_
 * Register new user
 * Unregister a user
 * Accessing records of performance records
-	**Diagram**
+
+**Diagram**
 
 ![F2](https://user-images.githubusercontent.com/68256356/101111566-84b5e800-35ec-11eb-8b23-5320865943c6.PNG)
 
 _Figure 2. Admin Use Case Diagram_
 
 **Brief Description**
+
 The system is not open to users outside the factory. Admin can add and delete users to the system. The system of the users does not have this authority.
 1.This page starts with admin running the system.
 2.There are 3 options displayed on the screen, "Create a new user", "Delete existing user record", and "view performance reports".
@@ -122,21 +124,22 @@ The system is not open to users outside the factory. Admin can add and delete us
 	5.1 Admin is viewing the records of the results users get when they complete the system.
 
 ### 3.2.3 Personnel Use Case
+**Use Case:**
 
-	**Use Case:**
-Choose Scenario
-Display Options
-Move
-Hold Object
-Drop Object
+* Choose Scenario
+* Display Options
+* Move
+* Hold Object
+* Drop Object
 
-**Diagram:**
+**Diagram**
 
 ![F3](https://user-images.githubusercontent.com/68256356/101111670-b62eb380-35ec-11eb-9dc4-67c33885016f.PNG)
 
 _Figure 3. Personnel Use Case_
 
 **Brief Description**
+
 Figure 3 is the staff usage mode. This diagram shows what the staff can do in simulation.
 1. 	Personnel can choose a scenario from a list of scenarios.
 2. 	The personnel can change their personal appearance.
@@ -147,18 +150,19 @@ Figure 3 is the staff usage mode. This diagram shows what the staff can do in si
 
 ###  3.2.4 Training Mode Use Case
 **Use Case:**
-Move
-Hold Object
-Drop Object
-Take Quiz 
-Answer Questions 
+* Move
+* Hold Object
+* Drop Object
+* Take Quiz 
+* Answer Questions 
 **Diagram:**
 
-![F4]((https://user-images.githubusercontent.com/68256356/101111745-e4ac8e80-35ec-11eb-8559-8e20e6f2e55e.PNG)
+![F4](https://user-images.githubusercontent.com/68256356/101111745-e4ac8e80-35ec-11eb-8559-8e20e6f2e55e.PNG)
 
 _Figure 4.Training Mode Use Case_
 
 **Brief Description**
+
 Personnel is trained on risks. Then they will take a quiz about education.
 1. 	Personnel enters the simulation environment.
 2. 	Personnel can move around the factory.
@@ -169,13 +173,15 @@ Personnel is trained on risks. Then they will take a quiz about education.
 7. 	If the staff fails the quiz, they are retrained.
 8. 	According to the score, the scenario can pass.
  ### 3.2.5 Scenario Mode Use Case
-	**Use Case:**
+
+**Use Case:**
 * View Objective Panel
 * Movement
 * Hold Object
 * Drop Object
 * Display Score
-	**Diagram**
+
+**Diagram**
 
 ![F5](https://user-images.githubusercontent.com/68256356/101111822-0c9bf200-35ed-11eb-927e-a104a6378c4e.PNG)
 
@@ -183,8 +189,8 @@ Personnel is trained on risks. Then they will take a quiz about education.
 _Figure 5: Scenario Use Case_
 
 **Brief Description**
+In the scenario mode, the user proceeds by completing three different scenarios, with each scenario, the user's different risk management competencies are measured. The user is assigned instructions and tasks, tests are made to measure its competence, thus its performance is measured. As the user completes their tasks, they can interact in a virtual environment by moving, holding and dropping objects.
 
-	In the scenario mode, the user proceeds by completing three different scenarios, with each scenario, the user's different risk management competencies are measured. The user is assigned instructions and tasks, tests are made to measure its competence, thus its performance is measured. As the user completes their tasks, they can interact in a virtual environment by moving, holding and dropping objects.
 	1.The user uses the simulation sequentially, starting with the first scenario.
 	2.The user can move around in the factory area.
 	3.The user interacts with the objects while accepting the tasks coming to the panel and answering the questions.
@@ -193,7 +199,7 @@ _Figure 5: Scenario Use Case_
 	6.When the scenarios are over, the user completes the simulation.
 
 ## 3.3 Performance Requirement
-	To keep real the simulation, the simulation must work without any lag. VR applications must more simple than PC applications because VR systems need more power to perform the task. The minimum system requirements[1] of Occulus Rift 2 are:
+To keep real the simulation, the simulation must work without any lag. VR applications must more simple than PC applications because VR systems need more power to perform the task. The minimum system requirements[1] of Occulus Rift 2 are:
 * CPU: Intel i5-4590 / AMD Ryzen 5 1500X or greater
 * RAM: 8 GB
 * Operating System: Windows 10
@@ -205,7 +211,7 @@ _Figure 5: Scenario Use Case_
 ### 3.6.1 Portability
 M-Risk is created by applying Unity 3D to integrate Oculus Quest 2 virtual reality glasses.Unity3D supports many virtual reality glasses, so the system can be used with VR glasses such as  Samsung Gear VR, HTC Vive, etc. by making adjustments in the system.
 ### 3.6.2 Performance
-	With the training mode, the initial training we give to the user to understand the system should be completed in approximately seven minutes. As the user starts to see the objects in the designed environment, the details of the object are given. The object should not be rendered until the user sees it.
+With the training mode, the initial training we give to the user to understand the system should be completed in approximately seven minutes. As the user starts to see the objects in the designed environment, the details of the object are given. The object should not be rendered until the user sees it.
 ### 3.6.3 Usability
 It is foreseen to be used for employees to be taken in system risk management training, it has a simple interface that can be understood by everyone. There is a training mode so that the employees can detect the system before testing, with this mode they are accustomed to the virtual reality system.
 ### 3.6.4 Availability
