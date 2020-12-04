@@ -93,6 +93,7 @@ There are not external communication interface requirements.
 ![f1](https://user-images.githubusercontent.com/68256356/101111296-ecb7fe80-35eb-11eb-923b-b512b2993905.PNG)
 
 _Figure 1: Home Screen Use Case Diagram_
+
 **Brief Description**
 1. When .exe file(application) opens, Home Screen is shown to users and admins.
 1. Admin enters and can show their self-screen.
@@ -104,6 +105,137 @@ _Figure 1: Home Screen Use Case Diagram_
 * Unregister a user
 * Accessing records of performance records
 	**Diagram**
+
+![F2](https://user-images.githubusercontent.com/68256356/101111566-84b5e800-35ec-11eb-8b23-5320865943c6.PNG)
+
+_Figure 2. Admin Use Case Diagram_
+
+**Brief Description**
+The system is not open to users outside the factory. Admin can add and delete users to the system. The system of the users does not have this authority.
+1.This page starts with admin running the system.
+2.There are 3 options displayed on the screen, "Create a new user", "Delete existing user record", and "view performance reports".
+3.If admin chooses “Register new user” option
+	3.1 Admin takes the name and surname of the new user and registers them.
+4.If admin chooses “Unregister a user” option
+	4.1 Admin deletes the user's information.
+5.If admin chooses “Access records” option
+	5.1 Admin is viewing the records of the results users get when they complete the system.
+
+### 3.2.3 Personnel Use Case
+
+	**Use Case:**
+Choose Scenario
+Display Options
+Move
+Hold Object
+Drop Object
+
+**Diagram:**
+
+![F3](https://user-images.githubusercontent.com/68256356/101111670-b62eb380-35ec-11eb-9dc4-67c33885016f.PNG)
+
+_Figure 3. Personnel Use Case_
+
+**Brief Description**
+Figure 3 is the staff usage mode. This diagram shows what the staff can do in simulation.
+1. 	Personnel can choose a scenario from a list of scenarios.
+2. 	The personnel can change their personal appearance.
+3. 	The personnel can move in the glass factory.
+4. 	The personnel can hold objects in the environment.
+5. 	Personnel can drop objects.
+
+
+###  3.2.4 Training Mode Use Case
+**Use Case:**
+Move
+Hold Object
+Drop Object
+Take Quiz 
+Answer Questions 
+**Diagram:**
+
+![F4]((https://user-images.githubusercontent.com/68256356/101111745-e4ac8e80-35ec-11eb-8559-8e20e6f2e55e.PNG)
+
+_Figure 4.Training Mode Use Case_
+
+**Brief Description**
+Personnel is trained on risks. Then they will take a quiz about education.
+1. 	Personnel enters the simulation environment.
+2. 	Personnel can move around the factory.
+3. 	Staff can pick up objects.
+4. 	Staff can drop objects.
+5. 	Personnel are trained about situations that may pose a risk.
+6. 	A quiz is made to the staff after training.
+7. 	If the staff fails the quiz, they are retrained.
+8. 	According to the score, the scenario can pass.
+ ### 3.2.5 Scenario Mode Use Case
+	**Use Case:**
+* View Objective Panel
+* Movement
+* Hold Object
+* Drop Object
+* Display Score
+	**Diagram**
+
+![F5](https://user-images.githubusercontent.com/68256356/101111822-0c9bf200-35ed-11eb-927e-a104a6378c4e.PNG)
+
+
+_Figure 5: Scenario Use Case_
+
+**Brief Description**
+
+	In the scenario mode, the user proceeds by completing three different scenarios, with each scenario, the user's different risk management competencies are measured. The user is assigned instructions and tasks, tests are made to measure its competence, thus its performance is measured. As the user completes their tasks, they can interact in a virtual environment by moving, holding and dropping objects.
+	1.The user uses the simulation sequentially, starting with the first scenario.
+	2.The user can move around in the factory area.
+	3.The user interacts with the objects while accepting the tasks coming to the panel and answering the questions.
+	4.When the user achieves or fails the given goals, they can see how many tasks remain in the scenario.
+	5.When the user successfully completes the first scenario, the next scenario that must be completed begins.
+	6.When the scenarios are over, the user completes the simulation.
+
+## 3.3 Performance Requirement
+	To keep real the simulation, the simulation must work without any lag. VR applications must more simple than PC applications because VR systems need more power to perform the task. The minimum system requirements[1] of Occulus Rift 2 are:
+* CPU: Intel i5-4590 / AMD Ryzen 5 1500X or greater
+* RAM: 8 GB
+* Operating System: Windows 10
+* VIDEO CARD: NVIDIA GeForce GTX 970 / AMD Radeon 400 Series or better
+* PIXEL SHADER: 5.1
+* VERTEX SHADER: 5.1
+* DEDICATED VIDEO RAM: 3 GB
+## 3.4 Software System Attributes
+### 3.6.1 Portability
+M-Risk is created by applying Unity 3D to integrate Oculus Quest 2 virtual reality glasses.Unity3D supports many virtual reality glasses, so the system can be used with VR glasses such as  Samsung Gear VR, HTC Vive, etc. by making adjustments in the system.
+### 3.6.2 Performance
+	With the training mode, the initial training we give to the user to understand the system should be completed in approximately seven minutes. As the user starts to see the objects in the designed environment, the details of the object are given. The object should not be rendered until the user sees it.
+### 3.6.3 Usability
+It is foreseen to be used for employees to be taken in system risk management training, it has a simple interface that can be understood by everyone. There is a training mode so that the employees can detect the system before testing, with this mode they are accustomed to the virtual reality system.
+### 3.6.4 Availability
+The system is open to the users determined by the admin, and the admin's permission is used.
+### 3.6.5 Scalability
+The system can be used with only one user, so there is no scalability requirement.
+### 3.6.6 Security
+The system is not used except for factory employees. Performance reports of employees and users who have used the program can only view the admin profile. The admin can make changes about the participants and their information.
+
+## 3.5 Safety Requirement
+The program will be used in VR devices. For this reason, at least 2 square meters of space is required for the user to move. There should be no objects in this area. They can get caught in these obstacles and injured. They could damage the VR device. Prolonged use of the VR device can cause headaches, nausea, and some radio symptoms.
+
+# 4.References
+[1] https://www.systemrequirementslab.com/cyri/requirements/oculus-quest-2/20359
+[2]"What is Virtual Reality?", vrs.org, 2020. [Online]. Available: https://www.vrs.org.uk/virtual-reality/what-is-virtual-reality.html. [Accessed: 04- Dec- 2020].
+[3]”Risk Management”,searchcompliance.techtarget.com,2020.[Online]Available:
+https://searchcompliance.techtarget.com/definition/risk-management#:~:text=Risk%20management%20is%20the%20process,errors%2C%20accidents%20and%20natural%20disasters.[Accessed: 04- Dec- 2020].
+[4]”Unity 3D”,en.wikipedia.org/wiki/Unity_(game_engine),2020[Online].Available:
+https://en.wikipedia.org/wiki/Unity_(game_engine).[Accessed: 04- Dec- 2020].
+[5]”Virtual Reality Headset”,en.wikipedia.org/wiki/Virtual_reality_headset,2020.[Online]Available:
+https://en.wikipedia.org/wiki/Virtual_reality_headset.[Accessed: 04- Dec- 2020].
+[6]"What is Scrum?", scrum.org, 2020. [Online]. Available: https://www.scrum.org/resources/what-is-scrum. [Accessed: 04- Dec- 2020].
+
+
+
+
+
+
+
+
 
 
 
