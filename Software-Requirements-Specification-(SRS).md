@@ -82,25 +82,26 @@ There are no external software interface requirements.
 There are not external communication interface requirements.
 ## 3.2 Functional Requirements
 ### 3.2.1 Home Screen Use Case
-Use Case:
+**Use Case:**
 * Login to application
 * Admin entrance
 * User entrance
 * Exit from application
-Diagram
+
+**Diagram**
 ![f1](https://user-images.githubusercontent.com/68256356/101111296-ecb7fe80-35eb-11eb-923b-b512b2993905.PNG)
 _Figure 1: Home Screen Use Case Diagram_
-Brief Description
+**Brief Description**
 1. When .exe file(application) opens, Home Screen is shown to users and admins.
 1. Admin enters and can show their self-screen.
 1. The user enters and shows their options.
 1. Consumers can exit.
 ### 3.2.2 Admin Use Case
-	Use Case:
+**Use Case:**
 * Register new user
 * Unregister a user
 * Accessing records of performance records
-	Diagram
+	**Diagram**
 
 
 
