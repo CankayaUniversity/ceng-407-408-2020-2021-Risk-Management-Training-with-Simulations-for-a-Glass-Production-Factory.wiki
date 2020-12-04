@@ -114,14 +114,14 @@ _Figure 2. Admin Use Case Diagram_
 **Brief Description**
 
 The system is not open to users outside the factory. Admin can add and delete users to the system. The system of the users does not have this authority.
-1.This page starts with admin running the system.
-2.There are 3 options displayed on the screen, "Create a new user", "Delete existing user record", and "view performance reports".
-3.If admin chooses “Register new user” option
-	3.1 Admin takes the name and surname of the new user and registers them.
-4.If admin chooses “Unregister a user” option
-	4.1 Admin deletes the user's information.
-5.If admin chooses “Access records” option
-	5.1 Admin is viewing the records of the results users get when they complete the system.
+1. This page starts with admin running the system.
+1. There are 3 options displayed on the screen, "Create a new user", "Delete existing user record", and "view performance reports".
+1. If admin chooses “Register new user” option
+	1. 3.1 Admin takes the name and surname of the new user and registers them.
+1. If admin chooses “Unregister a user” option
+ 	1. 4.1 Admin deletes the user's information.
+1. If admin chooses “Access records” option
+ 	1. 5.1 Admin is viewing the records of the results users get when they complete the system.
 
 ### 3.2.3 Personnel Use Case
 **Use Case:**
@@ -155,6 +155,7 @@ Figure 3 is the staff usage mode. This diagram shows what the staff can do in si
 * Drop Object
 * Take Quiz 
 * Answer Questions 
+
 **Diagram:**
 
 ![F4](https://user-images.githubusercontent.com/68256356/101111745-e4ac8e80-35ec-11eb-8559-8e20e6f2e55e.PNG)
@@ -189,14 +190,14 @@ Personnel is trained on risks. Then they will take a quiz about education.
 _Figure 5: Scenario Use Case_
 
 **Brief Description**
-In the scenario mode, the user proceeds by completing three different scenarios, with each scenario, the user's different risk management competencies are measured. The user is assigned instructions and tasks, tests are made to measure its competence, thus its performance is measured. As the user completes their tasks, they can interact in a virtual environment by moving, holding and dropping objects.
 
-	1.The user uses the simulation sequentially, starting with the first scenario.
-	2.The user can move around in the factory area.
-	3.The user interacts with the objects while accepting the tasks coming to the panel and answering the questions.
-	4.When the user achieves or fails the given goals, they can see how many tasks remain in the scenario.
-	5.When the user successfully completes the first scenario, the next scenario that must be completed begins.
-	6.When the scenarios are over, the user completes the simulation.
+In the scenario mode, the user proceeds by completing three different scenarios, with each scenario, the user's different risk management competencies are measured. The user is assigned instructions and tasks, tests are made to measure its competence, thus its performance is measured. As the user completes their tasks, they can interact in a virtual environment by moving, holding and dropping objects.
+1. The user uses the simulation sequentially, starting with the first scenario.
+1. The user can move around in the factory area.
+1. The user interacts with the objects while accepting the tasks coming to the panel and answering the questions.
+1. When the user achieves or fails the given goals, they can see how many tasks remain in the scenario.
+1. When the user successfully completes the first scenario, the next scenario that must be completed begins.
+1. When the scenarios are over, the user completes the simulation.
 
 ## 3.3 Performance Requirement
 To keep real the simulation, the simulation must work without any lag. VR applications must more simple than PC applications because VR systems need more power to perform the task. The minimum system requirements[1] of Occulus Rift 2 are:
@@ -225,15 +226,15 @@ The system is not used except for factory employees. Performance reports of empl
 The program will be used in VR devices. For this reason, at least 2 square meters of space is required for the user to move. There should be no objects in this area. They can get caught in these obstacles and injured. They could damage the VR device. Prolonged use of the VR device can cause headaches, nausea, and some radio symptoms.
 
 # 4.References
-[1] https://www.systemrequirementslab.com/cyri/requirements/oculus-quest-2/20359
-[2]"What is Virtual Reality?", vrs.org, 2020. [Online]. Available: https://www.vrs.org.uk/virtual-reality/what-is-virtual-reality.html. [Accessed: 04- Dec- 2020].
-[3]”Risk Management”,searchcompliance.techtarget.com,2020.[Online]Available:
-https://searchcompliance.techtarget.com/definition/risk-management#:~:text=Risk%20management%20is%20the%20process,errors%2C%20accidents%20and%20natural%20disasters.[Accessed: 04- Dec- 2020].
-[4]”Unity 3D”,en.wikipedia.org/wiki/Unity_(game_engine),2020[Online].Available:
-https://en.wikipedia.org/wiki/Unity_(game_engine).[Accessed: 04- Dec- 2020].
-[5]”Virtual Reality Headset”,en.wikipedia.org/wiki/Virtual_reality_headset,2020.[Online]Available:
-https://en.wikipedia.org/wiki/Virtual_reality_headset.[Accessed: 04- Dec- 2020].
-[6]"What is Scrum?", scrum.org, 2020. [Online]. Available: https://www.scrum.org/resources/what-is-scrum. [Accessed: 04- Dec- 2020].
+* [1] https://www.systemrequirementslab.com/cyri/requirements/oculus-quest-2/20359
+* [2]"What is Virtual Reality?", vrs.org, 2020. [Online]. Available: https://www.vrs.org.uk/virtual-reality/what-is-virtual-reality.html. [Accessed: 04- Dec- 2020].
+* [3]”Risk Management”,searchcompliance.techtarget.com,2020.[Online]Available:
+* https://searchcompliance.techtarget.com/definition/risk-management#:~:text=Risk%20management%20is%20the%20process,errors%2C%20accidents%20and%20natural%20disasters.[Accessed: 04- Dec- 2020].
+* [4]”Unity 3D”,en.wikipedia.org/wiki/Unity_(game_engine),2020[Online].Available:
+* https://en.wikipedia.org/wiki/Unity_(game_engine).[Accessed: 04- Dec- 2020].
+* [5]”Virtual Reality Headset”,en.wikipedia.org/wiki/Virtual_reality_headset,2020.[Online]Available:
+* https://en.wikipedia.org/wiki/Virtual_reality_headset.[Accessed: 04- Dec- 2020].
+* [6]"What is Scrum?", scrum.org, 2020. [Online]. Available: https://www.scrum.org/resources/what-is-scrum. [Accessed: 04- Dec- 2020].
 
 
 
