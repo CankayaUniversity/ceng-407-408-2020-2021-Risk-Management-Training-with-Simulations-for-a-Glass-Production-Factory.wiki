@@ -1,5 +1,9 @@
 # Software Requirements Specification
 
+[1. Introduction](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Risk-Management-Training-with-Simulations-for-a-Glass-Production-Factory/wiki/Software-Requirements-Specification-(SRS)#1introduction)
+[1.2 Scope of Purpose](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Risk-Management-Training-with-Simulations-for-a-Glass-Production-Factory/wiki/Software-Requirements-Specification-(SRS)#12-scope-of-purpose)
+[1.3 Glossary](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Risk-Management-Training-with-Simulations-for-a-Glass-Production-Factory/wiki/Software-Requirements-Specification-(SRS)#13-glossary)
+
 
 * Ecem Emiroğlu	201611018
 * Ayşe Simge Almaş 201432005
