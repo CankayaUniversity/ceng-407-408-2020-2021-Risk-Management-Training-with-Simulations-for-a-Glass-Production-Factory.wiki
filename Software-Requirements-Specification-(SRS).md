@@ -89,7 +89,9 @@ There are not external communication interface requirements.
 * Exit from application
 
 **Diagram**
+
 ![f1](https://user-images.githubusercontent.com/68256356/101111296-ecb7fe80-35eb-11eb-923b-b512b2993905.PNG)
+
 _Figure 1: Home Screen Use Case Diagram_
 **Brief Description**
 1. When .exe file(application) opens, Home Screen is shown to users and admins.
