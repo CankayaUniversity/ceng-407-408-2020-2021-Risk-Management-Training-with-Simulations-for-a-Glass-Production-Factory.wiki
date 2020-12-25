@@ -11,7 +11,7 @@
 > > * [2.2.1 Profile Management](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Risk-Management-Training-with-Simulations-for-a-Glass-Production-Factory/wiki/Software-Design-Description-(SDD)#221-profile-management)
 > > * [2.2.2 Training Mode](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Risk-Management-Training-with-Simulations-for-a-Glass-Production-Factory/wiki/Software-Design-Description-(SDD)#222-training-mode)
 > > * [2.2.3 Scenario Mode](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Risk-Management-Training-with-Simulations-for-a-Glass-Production-Factory/wiki/Software-Design-Description-(SDD)#223-scenario-mode)
-> > * [2.3 Activity Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Risk-Management-Training-with-Simulations-for-a-Glass-Production-Factory/wiki/Software-Design-Description-(SDD)#23-activity-diagram)
+>  * [2.3 Activity Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Risk-Management-Training-with-Simulations-for-a-Glass-Production-Factory/wiki/Software-Design-Description-(SDD)#23-activity-diagram)
 * [3. Use Case Realization](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Risk-Management-Training-with-Simulations-for-a-Glass-Production-Factory/wiki/Software-Design-Description-(SDD)#3-use-case-realization)
 > * [3.1 Brief Description](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Risk-Management-Training-with-Simulations-for-a-Glass-Production-Factory/wiki/Software-Design-Description-(SDD)#31-brief-description)
 > > * [3.1.1 GUI](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Risk-Management-Training-with-Simulations-for-a-Glass-Production-Factory/wiki/Software-Design-Description-(SDD)#311-gui)
