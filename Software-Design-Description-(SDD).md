@@ -26,58 +26,62 @@ It was planned to use the Scrum method to develop projects. This method is an ag
 There are 3 main roles in the Scrum method. These are the product owner, the scrum master and the writing team. The product owner is the person who maintains the communication between the software team and the business unit. Scrum Master knows scrum rules and theories well. 
 
 It is the person responsible for the team's implementation of these rules. The software team is the person who will complete all the work involved in a sprint. The Scrum method ensures that the problem is solved before it grows. Managing changes is easier with the use of sprint and continuous notification [3]. Below is the Gantt chart. Task and time boxes define the work done and indicate its duration.
+
 ![](https://user-images.githubusercontent.com/68256356/103142342-97ff3380-4712-11eb-9f0d-70b11ac46eb3.PNG)
 
 ### 2.1.1 Class Diagram 
+
 ![](https://user-images.githubusercontent.com/68256356/103142348-bcf3a680-4712-11eb-9810-3584949378f9.PNG)
+
 Figure 2 displays the information about the connections between system attributes. The main player has located the middle of the class diagram. The employee is the player of Scenario and Training mode. Every employee reaches the simulation modes with self ID and name. In the training mode, there is an Orientation Mode which guides the player about simulation. Employees can enter the Orientation Mode or just practice freely. This practice mode educates the Employee for Scenario Mode. In the scenario mode, the Employee can show the self-performance and current scenario number. Because there is more than one scenario. In the general perspective, An admin will manage all processes. Admin will allow the employee to use the system and admin can learn the employees’ performances. On the report page, the admin can see all employees and their learning process. Generally, a system done for employees and admin will evaluate the employees’ performance. 
 
 ## 2.2. Architecture Design of Simulation	
-2.2.1 Profile Management
-Summary:This system is available for both standard users and users in administrative positions.Users can use training and scenario mode and log out of the system.Admin user can register and unregister a user, update people's information. Allows the user to use mods.
-Actor: Admin,Employee
+### 2.2.1 Profile Management
+**Summary:**This system is available for both standard users and users in administrative positions.Users can use training and scenario mode and log out of the system.Admin user can register and unregister a user, update people's information. Allows the user to use mods.
+**Actor:** Admin,Employee
 Precondition:The employee must have received theoretical training in risk management and must be registered in the system.
-Basic Sequence:
-Admin allows the user to begin.
-Admin logs the user into the system.
-Admin can view users' records and update.
-The employee starts training starting from the training mode.
-The employee can exit training.
-Post Condition:There is no post condition.
-Priority:Medium
-2.2.2 Training Mode				
-Summary: This system can be used by both workers and admin. Employees can visit the factory, receive training, take exams, and answer questions. Manager can add, update and delete questions.
-Actor: Admin, Employee
+**Basic Sequence:**
+1. Admin allows the user to begin.
+2. Admin logs the user into the system.
+3. Admin can view users' records and update.
+4. The employee starts training starting from the training mode.
+5. The employee can exit training.
+**Post Condition:**There is no post condition.
+**Priority:**Medium
+### 2.2.2 Training Mode				
+**Summary:** This system can be used by both workers and admin. Employees can visit the factory, receive training, take exams, and answer questions. Manager can add, update and delete questions.
+**Actor:** Admin, Employee
 Prerequisite: The manager must assign this task to the employee.
-Basic Sequence:
- Admin assigns employee tasks.
-The employee navigates in the factory environment.
- The video gives training about the risks.
- The employee will take a quiz.
- If the result of the test fails, it will be retained.
- The manager can add ,remove and update questions
-Exception: There is no exception.
-Posting Change: Admins’ changes will be recorded in the relevant table. The employee’s score will be updated in the relevant table.
-Priority:High
+**Basic Sequence:**
+1.  Admin assigns employee tasks.
+2.  The employee navigates in the factory environment.
+3.  The video gives training about the risks.
+4.  The employee will take a quiz.
+5.  If the result of the test fails, it will be retained.
+6.  The manager can add ,remove and update questions
+**Exception:** There is no exception.
+**Posting Change:** Admins’ changes will be recorded in the relevant table. The employee’s score will be updated in the relevant table.
+**Priority:**Medium
 
-2.2.3 Scenario Mode				
-Summary: The manager gives permission to employees to use simulation mode. Scenario mode includes 3 different risk management scenarios. Switching from one mode to another will not be allowed without completing it. At the end a performance report will be displayed to the employee.
-Actor: Admin, Employee
+### 2.2.3 Scenario Mode				
+**Summary:** The manager gives permission to employees to use simulation mode. Scenario mode includes 3 different risk management scenarios. Switching from one mode to another will not be allowed without completing it. At the end a performance report will be displayed to the employee.
+**Actor:** Admin, Employee
 Prerequisite: Training mode must be completed by the employee before starting the scenario mode and permission must have taken from the manager.
-Basic Sequence:
-Employees can pause the scenario mode.
-Employees can move around the factory environment.
-Employees can interact with the objects.
-During the production process risk events occur. 
-The employee is asked questions about solve the risk problem
-If answers can solve the problem, the employee goes to the next scenario.
-Exception: There is no exception.
-Posting Change:
-Priority: High
+**Basic Sequence:**
+1. Employees can pause the scenario mode.
+2. Employees can move around the factory environment.
+3. Employees can interact with the objects.
+4. During the production process risk events occur. 
+5. The employee is asked questions about solve the risk problem
+6. If answers can solve the problem, the employee goes to the next scenario.
+**Exception:** There is no exception.
+**Posting Change:** None
+**Priority:** High
 
 
 ## 2.3. Activity Diagram
-![](https://user-images.githubusercontent.com/68256356/103142361-f0363580-4712-11eb-902f-03de4ad8e6a7.PNG)	
+![](https://user-images.githubusercontent.com/68256356/103142361-f0363580-4712-11eb-902f-03de4ad8e6a7.PNG)
+	
 Figure 3 is an activity diagram explaining how the system works.The user that admin saves on the system then allows it starts with training mode.With this mode, you are taught how to use the system by navigating around, then sample questions such as test questions that exist in scenario mode are directed to prepare the scenario mode.After successfully completing this part, it is directed to scenario mode. After successfully completing the stages in scenario mode, the training is completed. The user can exit at any point. After the training is completed, the admin can view the records.
 # 3. Use Case Realization 	
 ![](https://user-images.githubusercontent.com/68256356/103142369-0fcd5e00-4713-11eb-897f-7ee258411b73.PNG)
