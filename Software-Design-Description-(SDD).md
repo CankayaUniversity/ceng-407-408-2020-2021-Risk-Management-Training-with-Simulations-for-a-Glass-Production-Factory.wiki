@@ -38,21 +38,17 @@ Figure 2 displays the information about the connections between system attribute
 ## 2.2. Architecture Design of Simulation	
 ### 2.2.1 Profile Management
 
-**Summary:**This system is available for both standard users and users in administrative positions.Users can use training and scenario mode and log out of the system.Admin user can register and unregister a user, update people's information. Allows the user to use mods.
-
-**Actor:** Admin,Employee
-Precondition:The employee must have received theoretical training in risk management and must be registered in the system.
-
+**Summary:** This system is available for both standard users and users in administrative positions.Users can use training and scenario mode and log out of the system. Admin user can register and unregister a user, update people's information. Allows the user to use mods.
+**Actor:** Admin, Employee
+**Precondition:** The employee must have received theoretical training in risk management and must be registered in the system.
 **Basic Sequence:**
 1. Admin allows the user to begin.
 2. Admin logs the user into the system.
 3. Admin can view users' records and update.
 4. The employee starts training starting from the training mode.
 5. The employee can exit training.
-
-**Post Condition:**There is no post condition.
-
-**Priority:**Medium
+**Post Condition:** There is no post condition.
+**Priority:** Medium
 ### 2.2.2 Training Mode				
 
 **Summary:** This system can be used by both workers and admin. Employees can visit the factory, receive training, take exams, and answer questions. Manager can add, update and delete questions.
