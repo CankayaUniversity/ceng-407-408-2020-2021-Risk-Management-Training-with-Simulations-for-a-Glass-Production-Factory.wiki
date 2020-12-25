@@ -108,5 +108,13 @@ In the simulation, character can move freely in the factory environment and can 
 
 In our project, a virtual environment was created with 3D modeling by adhering to a factory sample.While the factory environment is being made, the designs of the objects that exist in real life are made in three dimensions in the modeling programs, then we transfer these objects to the unity project where we organize the terrain.We have only one area for our education.The user, the character in the simulation, starts training mode inside the factory. In this mode, he wanders around the factory, recognizes the tools and environment in the factory. The user discovers to click on the yes and no buttons on the screen by giving a few test screens.After this mode, with the scenario mode, events consisting of 3 parts take place within the factory where the user will receive risk management training and questions are asked on the test screens, tasks are given to learn what to do in these events. Task points are marked with flashing lights, reaching those areas and reaching the quiz screens.The success of the tests that the user has completed is measured, and accordingly, it is decided whether the training has been completed or not. The duration of these tests is followed up.
 	
+# 5.References
+1. "Unity - Products", Unity, 2017. [Online]. Available: https://unity3d.com/unity. [Accessed: 23- Dec- 2020]
+2. Juliani, A., Berges, V. P., Vckay, E., Gao, Y., Henry, H., Mattar, M., & Lange, D. (2018). Unity: A general platform for intelligent agents. arXiv preprint arXiv:1809.02627.
+3. All You Need to Know About UML Diagrams: Types and 5+ Examples. (2018). Retrieved 25 December 2020, from https://tallyfy.com/uml-diagram/
+4. What is Virtual Reality? - Virtual Reality Society. (2020). Retrieved 22 December 2020, from https://www.vrs.org.uk/virtual-reality/what-is-virtual-reality.html
+5. Software design description. (2014). Retrieved 23 December 2020, from https://en.wikipedia.org/wiki/Software_design_description
+6. What is Scrum?. (2020). Retrieved 25 December 2020, from https://www.scrum.org/resources/what-is-scrum
+7. What is Risk Management and Why is it Important?. (2020). Retrieved 25 December 2020, from https://searchcompliance.techtarget.com/definition/risk-management#:~:text=Risk%20managem
 
 	
