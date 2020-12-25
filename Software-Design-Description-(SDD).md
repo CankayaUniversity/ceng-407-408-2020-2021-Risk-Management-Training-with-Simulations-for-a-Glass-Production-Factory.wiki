@@ -1,3 +1,9 @@
+* [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Risk-Management-Training-with-Simulations-for-a-Glass-Production-Factory/wiki/Software-Design-Description-(SDD)#1-introduction)
+
+
+
+
+
 # 1. INTRODUCTION
 ## 1.1. Purpose				
 The purpose of this Software Design Document is to provide details of the titled project as “Mrisk Management”. The target audience of this project is glass production factories. It aims to teach the correct behavior in case of accidents that may occur in the glass factory. It is aimed to create an environment containing real world objects. This program consists of two main modes as training and scenario mode. In the training mode, the participants tour the factory area. Information about the risks will be given. After the information, a participatory test will be done. If the result of the test is not above a certain score, it can switch to scenario mode. In scenario mode, participants will start in the factory area. It will be directed to the task area in the factory with red arrows. Risk environments will be created for the participant. A certain time will be given to respond to this risk. It is designed to be used in VR technology of simulation. An area of ​​2 square meters should be created for the participant to move freely.
