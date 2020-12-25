@@ -8,7 +8,7 @@ This SDD document is the description of the design of project M-risk Management.
 In the general perspective, simulation designed for improving employees' risk management ability. Characters can move freely in the designed Factory environment. In the training part, the user will get a chance to know what simulation can do. This mode can be thought of as a first look of the simulation. There is a simple factory environment and users get familiar to the environment while moving around. Also there is an integrated mode in the Training mode. Thanks to that integrated mode, users face the main directives like move to the point or answer the question using Oculus Quest2. Thanks to that promotion mode, whether an individual is ready to pass scenario mode or not can be tested. The second mode is called scenario mode. This mode is the main part of simulation. Employees came across the specified risks in this mode. Risk occurs and some professionally prepared questions are asked to employees. This question's main purpose is to teach the acts against the risk situations and also to test the employees knowledge.
 
 ## 1.3. Glossary	
-![](https://user-images.githubusercontent.com/68256356/103142312-553d5b80-4712-11eb-9bf1-b847b3c5aa79.PNG)
+![](https://user-images.githubusercontent.com/68256356/103142592-a8b1a880-4716-11eb-9122-568840b39d75.PNG)
 
 ## 1.4. Overview of Document		
 SDD is subdivided with numbers and the contents of the sections are mentioned below.
