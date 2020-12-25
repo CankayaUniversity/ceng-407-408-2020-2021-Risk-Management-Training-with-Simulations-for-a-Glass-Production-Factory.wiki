@@ -81,6 +81,7 @@ Figure 2 displays the information about the connections between system attribute
 **Summary:** The manager gives permission to employees to use simulation mode. Scenario mode includes 3 different risk management scenarios. Switching from one mode to another will not be allowed without completing it. At the end a performance report will be displayed to the employee.
 
 **Actor:** Admin, Employee
+
 **Prerequisite:** Training mode must be completed by the employee before starting the scenario mode and permission must have taken from the manager.
 
 **Basic Sequence:**
