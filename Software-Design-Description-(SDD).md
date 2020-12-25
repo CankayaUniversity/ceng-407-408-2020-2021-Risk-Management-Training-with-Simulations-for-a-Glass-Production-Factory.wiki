@@ -37,21 +37,30 @@ Figure 2 displays the information about the connections between system attribute
 
 ## 2.2. Architecture Design of Simulation	
 ### 2.2.1 Profile Management
+
 **Summary:**This system is available for both standard users and users in administrative positions.Users can use training and scenario mode and log out of the system.Admin user can register and unregister a user, update people's information. Allows the user to use mods.
+
 **Actor:** Admin,Employee
 Precondition:The employee must have received theoretical training in risk management and must be registered in the system.
+
 **Basic Sequence:**
 1. Admin allows the user to begin.
 2. Admin logs the user into the system.
 3. Admin can view users' records and update.
 4. The employee starts training starting from the training mode.
 5. The employee can exit training.
+
 **Post Condition:**There is no post condition.
+
 **Priority:**Medium
 ### 2.2.2 Training Mode				
+
 **Summary:** This system can be used by both workers and admin. Employees can visit the factory, receive training, take exams, and answer questions. Manager can add, update and delete questions.
+
 **Actor:** Admin, Employee
-Prerequisite: The manager must assign this task to the employee.
+
+**Prerequisite:** The manager must assign this task to the employee.
+
 **Basic Sequence:**
 1.  Admin assigns employee tasks.
 2.  The employee navigates in the factory environment.
@@ -59,14 +68,19 @@ Prerequisite: The manager must assign this task to the employee.
 4.  The employee will take a quiz.
 5.  If the result of the test fails, it will be retained.
 6.  The manager can add ,remove and update questions
+
 **Exception:** There is no exception.
+
 **Posting Change:** Admins’ changes will be recorded in the relevant table. The employee’s score will be updated in the relevant table.
+
 **Priority:**Medium
 
 ### 2.2.3 Scenario Mode				
 **Summary:** The manager gives permission to employees to use simulation mode. Scenario mode includes 3 different risk management scenarios. Switching from one mode to another will not be allowed without completing it. At the end a performance report will be displayed to the employee.
+
 **Actor:** Admin, Employee
 Prerequisite: Training mode must be completed by the employee before starting the scenario mode and permission must have taken from the manager.
+
 **Basic Sequence:**
 1. Employees can pause the scenario mode.
 2. Employees can move around the factory environment.
@@ -74,8 +88,11 @@ Prerequisite: Training mode must be completed by the employee before starting th
 4. During the production process risk events occur. 
 5. The employee is asked questions about solve the risk problem
 6. If answers can solve the problem, the employee goes to the next scenario.
+
 **Exception:** There is no exception.
+
 **Posting Change:** None
+
 **Priority:** High
 
 
