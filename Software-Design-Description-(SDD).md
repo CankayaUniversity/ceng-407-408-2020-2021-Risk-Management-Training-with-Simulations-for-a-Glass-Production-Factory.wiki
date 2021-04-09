@@ -54,6 +54,7 @@ There are 3 main roles in the Scrum method. These are the product owner, the scr
 It is the person responsible for the team's implementation of these rules. The software team is the person who will complete all the work involved in a sprint. The Scrum method ensures that the problem is solved before it grows. Managing changes is easier with the use of sprint and continuous notification [3]. Below is the Gantt chart. Task and time boxes define the work done and indicate its duration.
 
 ![](https://user-images.githubusercontent.com/68256356/103142342-97ff3380-4712-11eb-9f0d-70b11ac46eb3.PNG)
+![Adsız](https://user-images.githubusercontent.com/72972424/114239315-99d1c780-998e-11eb-99d2-f32ab4db9162.jpg)
 
 ### 2.1.1 Class Diagram 
 
