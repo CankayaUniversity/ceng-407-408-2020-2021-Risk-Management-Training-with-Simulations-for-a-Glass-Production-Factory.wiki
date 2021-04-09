@@ -103,49 +103,11 @@ There are no external software interface requirements.
 ### 3.1.4 Communications interfaces
 There are not external communication interface requirements.
 ## 3.2 Functional Requirements
-### 3.2.1 Home Screen Use Case
-**Use Case:**
-* Login to application
-* Admin entrance
-* User entrance
-* Exit from application
 
-**Diagram**
 
-![f1](https://user-images.githubusercontent.com/68256356/101111296-ecb7fe80-35eb-11eb-923b-b512b2993905.PNG)
 
-_Figure 1: Home Screen Use Case Diagram_
 
-**Brief Description**
-1. When .exe file(application) opens, Home Screen is shown to users and admins.
-1. Admin enters and can show their self-screen.
-1. The user enters and shows their options.
-1. Consumers can exit.
-### 3.2.2 Admin Use Case
-**Use Case:**
-* Register new user
-* Unregister a user
-* Accessing records of performance records
-
-**Diagram**
-
-![F2](https://user-images.githubusercontent.com/68256356/101111566-84b5e800-35ec-11eb-8b23-5320865943c6.PNG)
-
-_Figure 2. Admin Use Case Diagram_
-
-**Brief Description**
-
-The system is not open to users outside the factory. Admin can add and delete users to the system. The system of the users does not have this authority.
-1. This page starts with admin running the system.
-1. There are 3 options displayed on the screen, "Create a new user", "Delete existing user record", and "view performance reports".
-1. If admin chooses “Register new user” option
-	1. 3.1 Admin takes the name and surname of the new user and registers them.
-1. If admin chooses “Unregister a user” option
- 	1. 4.1 Admin deletes the user's information.
-1. If admin chooses “Access records” option
- 	1. 5.1 Admin is viewing the records of the results users get when they complete the system.
-
-### 3.2.3 Personnel Use Case
+### 3.2.1 Personnel Use Case
 **Use Case:**
 
 * Choose Scenario
@@ -170,7 +132,7 @@ Figure 3 is the staff usage mode. This diagram shows what the staff can do in si
 5. 	Personnel can drop objects.
 
 
-###  3.2.4 Training Mode Use Case
+###  3.2.2 Training Mode Use Case
 **Use Case:**
 * Move
 * Hold Object
@@ -195,7 +157,7 @@ Personnel is trained on risks. Then they will take a quiz about education.
 6. 	A quiz is made to the staff after training.
 7. 	If the staff fails the quiz, they are retrained.
 8. 	According to the score, the scenario can pass.
- ### 3.2.5 Scenario Mode Use Case
+ ### 3.2.3 Scenario Mode Use Case
 
 **Use Case:**
 * View Objective Panel
