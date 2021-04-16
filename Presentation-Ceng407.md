@@ -1,0 +1,1 @@
+[Presentation](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Risk-Management-Training-with-Simulations-for-a-Glass-Production-Factory/files/6328132/CENG407.pdf)
